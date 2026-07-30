@@ -1,0 +1,56 @@
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#f5f5f5;
+    font-family:Arial, sans-serif;
+}
+
+h1{
+    font-size: 40px;
+    color: #dfb510;
+}
+div{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.15);
+    text-align:center;
+}
+#message{
+    font-size: 20px;
+    color: red;
+}
+#guessInput{
+    padding: 8px 30px;
+}
+#submit{
+  background-color: #5ecd61;
+  color: white;
+  font-size: 16px;
+  padding: 8px 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#submit:hover {
+  background-color: #0e6612;
+}
+#submit:disabled {
+    display:none;
+}
+#restart{
+    display:none;
+    background-color: #5ecd61;
+    color: white;
+    font-size: 16px;
+    padding: 8px 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#restart:hover {
+  background-color: #0e6612;
+}
